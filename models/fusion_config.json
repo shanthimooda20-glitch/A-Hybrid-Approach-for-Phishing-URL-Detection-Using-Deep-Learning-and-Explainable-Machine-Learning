@@ -1,0 +1,16 @@
+{
+  "method": "logistic_regression",
+  "coef_rf": 4.017769256361049,
+  "coef_lstm": 4.6374154947585,
+  "intercept": -4.236691263504759,
+  "threshold": 0.5,
+  "selection": {
+    "method": "logistic_regression",
+    "inputs": [
+      "rf_probability",
+      "lstm_probability"
+    ],
+    "fit_size": 14088,
+    "C": 1.0
+  }
+}
