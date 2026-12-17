@@ -11,6 +11,9 @@ app_port: 7860
 [![SQLite](https://img.shields.io/badge/SQLite-SQLAlchemy-003B57?logo=sqlite&logoColor=white)](https://www.sqlalchemy.org/)
 [![Tests](https://img.shields.io/badge/tests-91%20passing-34d399)](#14-testing)
 [![License](https://img.shields.io/badge/license-MIT-64748b)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Railway-0B0D0E?logo=railway&logoColor=white)](https://phishing-url-detection-hybrid-production.up.railway.app)
+
+> **Live Demo:** https://phishing-url-detection-hybrid-production.up.railway.app
 
 A full-stack web application that classifies a URL as **Safe**, **Suspicious**
 or **Phishing** using a machine-learning model trained on 140,878 real URLs.
